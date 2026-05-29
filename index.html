@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Lavanya ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+text-align:center;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+padding:80px 20px;
+}
+
+h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.subtitle{
+font-size:22px;
+}
+
+.btn{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4d6d;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.memory{
+display:none;
+padding:30px;
+font-size:20px;
+line-height:1.8;
+}
+
+.main-photo{
+width:320px;
+max-width:90%;
+border-radius:20px;
+box-shadow:0 0 20px rgba(255,255,255,.6);
+margin-top:30px;
+cursor:pointer;
+}
+
+.gallery{
+padding:40px 20px;
+}
+
+.gallery h2{
+margin-bottom:20px;
+}
+
+.gallery img{
+width:220px;
+max-width:90%;
+margin:10px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(255,255,255,.5);
+}
+
+.final{
+padding:40px 20px;
+font-size:22px;
+line-height:1.8;
+}
+
+.heart{
+position:fixed;
+color:red;
+font-size:25px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>🎂 Happy Birthday Lavanya ❤️</h1>
+
+<p class="subtitle">
+A Special Gift From Gokularaj 💖
+</p>
+
+<button class="btn" onclick="showMemory()">
+🎁 Open Surprise
+</button>
+
+<br>
+
+<img src="DCIM/lavanya1.jpg" 
+class="main-photo" onclick="showMemory()">
+
+</section>
+
+<div class="memory" id="memory">
+
+💖 Dear Lavanya 💖
+
+<br><br>
+
+Indha photo verum photo illa...
+En manasula irukkura azhagana ninaivu. ✨
+
+<br><br>
+
+Un sirippu enakku santhosham,
+Un happiness enakku mukkiyam. ❤️
+
+<br><br>
+
+Birthday-ku naan kudukkura periya gift edhuvum illa...
+Aana indha website full-a unakkaga manasula irundhu seithadhu. 💕
+
+<br><br>
+
+🎂 Happy Birthday Lavanya 🎂
+
+<br><br>
+
+— Gokularaj ❤️
+
+</div>
+
+<section class="gallery">
+
+<h2>📸 Beautiful Memories</h2>
+
+<img src="DCIM/lavanya2.jpg" width="250">
+<br>
+<p>✨ The day the world got a little brighter.</p>
+
+<br>
+
+<img src="DCIM/lavanya3.jpg" width="250">
+<br>
+<p>💜 That smile is my favourite view.</p>
+
+<br>
+
+ <img src="DCIM/lavanya4.jpg" width="250">
+<br>
+<p>😎 Cute, confident and unforgettable.</p>
+
+<br>
+
+<img src="DCIM/lavanya5.jpg" width="250">
+<br>
+<p>🌹 Beautiful moments, beautiful memories.</p>
+
+</section>
+
+<section class="final">
+
+💖 Dear Lavanya,
+
+<br><br>
+
+Unnai sandhithathu en vaalkaiyin azhagana nigazhvu.
+
+Indha website oru birthday gift mattum illa,
+unakku naan vaithirukkum anbin ninaivu. ✨
+
+<br><br>
+
+Nee eppovum santhoshama sirichukitte irukkanum.
+
+<br><br>
+
+🎂 Happy Birthday Lavanya 🎂
+
+<br><br>
+
+With Love,
+
+<br>
+
+❤️ Gokularaj ❤️
+
+</section>
+
+<script>
+
+function showMemory(){
+document.getElementById("memory").style.display="block";
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
